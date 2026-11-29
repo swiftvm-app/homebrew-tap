@@ -1,28 +1,28 @@
 class Svm < Formula
   desc "Linux virtual machines for AI agents"
   homepage "https://github.com/swiftvm-app/cli"
-  version "0.2.1"
+  version "0.3.0"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/swiftvm-app/cli/releases/download/v0.2.1/svm-macos-arm64.tar.gz"
-      sha256 "6f26e5de5d306c25a775e9f8d2337a73f39f64e4ebdf945ce9b16a42badf8dc4"
+      url "https://github.com/swiftvm-app/cli/releases/download/v0.3.0/svm-macos-arm64.tar.gz"
+      sha256 "ea837a644121719880e6c64ac7286d1248516377663d3d25e262b1a7f7523a2d"
     end
     on_intel do
-      url "https://github.com/swiftvm-app/cli/releases/download/v0.2.1/svm-macos-x86_64.tar.gz"
-      sha256 "a4f900e40090a9694e545f2516cb2302ac7e38e946bd721b7deac884715b79b3"
+      url "https://github.com/swiftvm-app/cli/releases/download/v0.3.0/svm-macos-x86_64.tar.gz"
+      sha256 "82587a01a84ddab90161d5856af2eb1e8ca6e23c389e01ae03d973f94e211146"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/swiftvm-app/cli/releases/download/v0.2.1/svm-linux-arm64.tar.gz"
-      sha256 "38011b180a2282af462288a8814cde79aa0158e42f7d25b0760815cc9ee09d90"
+      url "https://github.com/swiftvm-app/cli/releases/download/v0.3.0/svm-linux-arm64.tar.gz"
+      sha256 "6c69070fc1b8f3056404e332b9516423a46a44a4181e1a9213c697c12f8f7ae2"
     end
     on_intel do
-      url "https://github.com/swiftvm-app/cli/releases/download/v0.2.1/svm-linux-x86_64.tar.gz"
-      sha256 "a52b604058a592fd19fbc1fd29ef90c2148ea6320dc42c440ab23afb26d330d7"
+      url "https://github.com/swiftvm-app/cli/releases/download/v0.3.0/svm-linux-x86_64.tar.gz"
+      sha256 "222bfa9ce5a5c1b6a0a6939a3cacc7d09f714cb6fc3f8842ce90a782144cb90f"
     end
   end
 
