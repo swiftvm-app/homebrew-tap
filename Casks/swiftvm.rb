@@ -1,6 +1,6 @@
 cask "swiftvm" do
-  version "1.15.0"
-  sha256 "baa3310f4f930549c9702278520aebe89cca2a2ef26c7511b5218e78054fb959"
+  version "1.16.0"
+  sha256 "faa20daf7623a3d83f515e4c8ad8cdcacb6933c9d5139a388079d7e8ed4e8e2e"
 
   url "https://github.com/swiftvm-app/swiftvm/releases/download/v#{version}/SwiftVM-#{version}.dmg"
   name "SwiftVM"
@@ -13,17 +13,26 @@ cask "swiftvm" do
   end
 
   auto_updates true
+  conflicts_with cask: "swiftvm-cli"
   depends_on arch: :arm64
 
   app "SwiftVM.app"
   binary "#{appdir}/SwiftVM.app/Contents/Helpers/swiftvm"
+
+  uninstall launchctl: "com.swiftvm.app.host"
 
   # The virtual machines, in ~/Library/Application Support/SwiftVM, are left alone on purpose.
   zap trash: [
     "~/Library/Caches/SwiftVM",
     "~/Library/Caches/com.swiftvm.app",
     "~/Library/HTTPStorages/com.swiftvm.app",
+    "~/Library/LaunchAgents/com.swiftvm.app.host.plist",
     "~/Library/Preferences/com.swiftvm.app.plist",
     "~/Library/Saved Application State/com.swiftvm.app.savedState",
   ]
+
+  caveats <<~EOS
+    Upgrading or reinstalling suspends running machines (or shuts down those that can't suspend)
+    and cancels unfinished creations. Start the machines and retry the creations afterwards.
+  EOS
 end
