@@ -1,6 +1,6 @@
 cask "swiftvm" do
-  version "1.18.0"
-  sha256 "a8c7b918ee93e9fc429258f6cbfaa269d21cf00c75cbac528fd6fc14e9e42870"
+  version "1.19.0"
+  sha256 "d55b57440a7fe4de989c6784a64c3428f92b7709126e541eb710a120fbabe827"
 
   url "https://github.com/swiftvm-app/swiftvm/releases/download/v#{version}/SwiftVM-#{version}.dmg"
   name "SwiftVM"
