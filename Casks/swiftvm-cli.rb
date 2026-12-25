@@ -1,6 +1,6 @@
 cask "swiftvm-cli" do
-  version "1.20.0"
-  sha256 "e25e4ba2a09c489348983d6d3fd6bd986f5ee1767e3caa0a35596eaf8046d8b7"
+  version "1.21.0"
+  sha256 "12d66de871c2f50d736c5bdd552f7a2bec9d3dcf633970f7335bed36dfbf0b35"
 
   url "https://github.com/swiftvm-app/swiftvm/releases/download/v#{version}/swiftvm-cli-#{version}-macos-arm64.tar.gz"
   name "SwiftVM CLI"
